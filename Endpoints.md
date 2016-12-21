@@ -7,7 +7,7 @@
 POST /communities/:community_id/recipient
 
 Payload:
-
+```
 recipient: {
       "transfer_interval": "weekly",
       "transfer_day": 5,
@@ -23,14 +23,14 @@ recipient: {
           :document_number => '111.111.111-11'
         }
     }
-
+```
 ## Contas bancárias
 
 ### Criação de conta
 *IMPORTANTE*: Não há opção para alteração de conta bancária
 
 POST /communities/:community_id/bankaccount
-
+```
 bank_account: {
       :bank_code => '237',
       :agencia => '1935',
@@ -41,3 +41,4 @@ bank_account: {
       :legal_name => 'foo bar loem',
       :document_number => '111.111.111-11'
     }
+```
