@@ -1,44 +1,8 @@
-# Pagamentos
+# Comunidade
 
-## Recebedor
-
-### Criação de conta
-
-POST /communities/:community_id/recipient
-
-Payload:
-```
-recipient: {
-      "transfer_interval": "weekly",
-      "transfer_day": 5,
-      "transfer_enabled": true,
-      "bank_account": {
-          :bank_code => '237',
-          :agencia => '1935',
-          :agencia_dv => '9',
-          :conta => '23398',
-          :conta_dv => '9',
-          :type => 'conta_corrente',
-          :legal_name => 'foo bar loem',
-          :document_number => '111.111.111-11'
-        }
-    }
-```
-## Contas bancárias
-
-### Criação de conta
-*IMPORTANTE*: Não há opção para alteração de conta bancária
-
-POST /communities/:community_id/bankaccount
-```
-bank_account: {
-      :bank_code => '237',
-      :agencia => '1935',
-      :agencia_dv => '9',
-      :conta => '23398',
-      :conta_dv => '9',
-      :type => 'conta_corrente',
-      :legal_name => 'foo bar loem',
-      :document_number => '111.111.111-11'
-    }
-```
+ | |
+-------|------------------------------------
+Titulo | Atualização de dados de recebedor
+URL | /communities/:id
+Método | PUT
+Parâmetros | **Exemplo**: <br> community: {<br>  recipient:<br>{ <br>transfer_interval: "monthly", <br>transfer_day: 15, <br>transfer_enabled: true, <br>bank_account: { <br>bank_code: '237', <br>agency: '1935', <br>agency_dig: '9', <br>account: '23398', <br>account_dig: '9', <br>type: 'conta_corrente', <br>legal_name: 'API BANK ACCOUNT', <br>document_number: '26268738888' <br>} <br>} <br>}
