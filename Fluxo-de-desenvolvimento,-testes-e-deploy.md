@@ -1,1 +1,1 @@
-O fluxo de desenvolvimento e deploy segue idêntico ao realizado no client. Favor consultar o [link](https://github.com/nossas/bonde-client/wiki/Fluxo-de-desenvolvimento,-testes-e-deploy)
+O fluxo de desenvolvimento, testes e deploy segue idêntico ao realizado no client. Favor consultar o [link](https://github.com/nossas/bonde-client/wiki/Fluxo-de-desenvolvimento,-testes-e-deploy)
